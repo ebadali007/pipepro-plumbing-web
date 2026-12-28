@@ -33,6 +33,8 @@
     .reveal.is-visible { opacity: 1; transform: translateY(0); }
   </style>
   <style id="motion-director-styles">
+    html, body { overflow-x: clip; max-width: 100%; }
+    @media (max-width: 639px) { header { overflow-x: clip; } header > div > a:first-child { min-width: 0 !important; flex: 1 1 auto !important; overflow: hidden !important; } header > div > a:first-child span.truncate { display: inline-block; max-width: 165px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } header > div > div { flex-shrink: 0 !important; } }
     /* Motion Director Layer — Trifecta Plumbing, Sewer & Drain Repair */
     html.lenis, html.lenis body { height: auto; }
     .lenis.lenis-smooth { scroll-behavior: auto !important; }
